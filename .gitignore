@@ -1,0 +1,9 @@
+# Environment variables (Secrets)
+.env
+
+# Python Virtual Environment
+.venv/
+__pycache__/
+
+# Frontend Node Modules (Vite usually handles this inside its own folder, but safe to add)
+frontend/node_modules/
